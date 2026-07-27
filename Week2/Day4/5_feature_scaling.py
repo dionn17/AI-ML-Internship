@@ -2,7 +2,7 @@ import pandas as pd
 from sklearn.preprocessing import StandardScaler, MinMaxScaler
 
 df = pd.read_csv("week2/Day4/feature_engineered_dataset.csv")
-
+ 
 # Numerical columns to scale
 columns = ["Age", "Fare"]
 
