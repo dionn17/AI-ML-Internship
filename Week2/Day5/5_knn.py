@@ -3,10 +3,8 @@ from sklearn.model_selection import train_test_split
 from sklearn.neighbors import KNeighborsClassifier
 from sklearn.metrics import accuracy_score
 
-# Load the dataset
 df = pd.read_csv("Week2/Day5/Iris.csv")     
 
-# Display dataset information
 print("First 5 Rows:")
 print(df.head())
 
@@ -20,8 +18,8 @@ print("\nShape of Dataset:")
 print(df.shape)
 
 # Split features and target
-X = df.iloc[:, :-1]      # All columns except last
-y = df.iloc[:, -1]       # Last column
+X = df.iloc[:, :-1]     
+y = df.iloc[:, -1]     
 
 # Split into Training and Testing data
 X_train, X_test, y_train, y_test = train_test_split(

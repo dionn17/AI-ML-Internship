@@ -3,10 +3,8 @@ from sklearn.model_selection import train_test_split
 from sklearn.tree import DecisionTreeClassifier
 from sklearn.metrics import accuracy_score
 
-# Load the dataset
 df = pd.read_csv("Week2/Day5/Iris.csv")  
 
-# Display dataset information
 print("First 5 Rows:")
 print(df.head())
 
